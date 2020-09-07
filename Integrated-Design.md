@@ -28,6 +28,6 @@
 |15.|	Breadboard|   |     |			|1|
 |16.|     Nuts and Bolts	|metal	|	-||
 |17.|	Connecting Wires|    |    |	-|
-1|8.	|cam	|acrylic sheet	|diameter 15cm|	1|
+|18.	|cam	|acrylic sheet	|diameter 15cm|	1|
 |19.|	Servo motor		||MG995	|1|
 |20.	|IC|	|	LM7805|	1|
