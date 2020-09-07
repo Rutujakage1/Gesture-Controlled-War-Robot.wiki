@@ -2,8 +2,7 @@
 Gesture based robotics is slowly gaining its momentum in industrial applications. A science museum is interested in showcasing this new trend.
 
 ### Gesture Controlled War Robot
-
-### |Sl No.	|Questions|	Answer	|Category|
+|Sl No.	|Questions|	Answer	|Category|
 |--------|-----------------|------------|---------|
 |1.	|On what surface should the robot work?	|On smooth as well as rough surface	|Objective|
 |2.	|Any specific design specification?	|Appearance should be like a war Robot	|Objective|
