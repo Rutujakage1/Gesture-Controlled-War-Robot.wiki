@@ -2,7 +2,7 @@
 Gesture based robotics is slowly gaining its momentum in industrial applications. A science museum is interested in showcasing this new trend.
 
 ### Gesture Controlled War Robot
-|Sl No.	|Questions|	Answer	|Category|
+|Sl No.	   |Questions|	Answer	|Category|
 |--------|-----------------|------------|---------|
 |1.	|On what surface should the robot work?	|On smooth as well as rough surface	|Objective|
 |2.	|Any specific design specification?	|Appearance should be like a war Robot	|Objective|
@@ -18,7 +18,7 @@ Gesture based robotics is slowly gaining its momentum in industrial applications
 |12.	|Any Extra features Required?	|Bluetooth connectivity|	Function|
 
 ### Obtain the information through basic survey and customer interaction and arrive at requirements
-|S No.|	Observation and from Lit-survey|	Requirements|
+|Sl No.    |	Observation and from Lit-survey|	Requirements|
 |-------|---------|-----------|
 |1.|	Based on the cost of the machines from the market	|the cost of the machine should not exceed 5000 Rs|
 |2.|	Based on the size of the available machines	|the size should be 1 feet x 1 feet x 1 feet|
