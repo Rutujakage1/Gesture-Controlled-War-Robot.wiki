@@ -8,5 +8,5 @@ Team Members for the Project:
 |------|------|-------|------|
 |1.|Ruthika Hosmani|1368|E&C|
 |2.|Rutuja Kage|1369|E&C|
-|3.|Rohit Kurdekar|1367|E&c|
+|3.|Rohit Kurdekar|1367|E&C|
 |4.|Harshavardhan|1351|E&E|
