@@ -1,0 +1,76 @@
+Need statement
+Gesture based robotics is slowly gaining its momentum in industrial applications. A science museum is interested in showcasing this new trend.
+
+Gesture Controlled Battle Robot
+User :
+Kaushik Sir
+
+Sl No.	Questions	Answer	Category
+1.	On what surface should the robot work?	On smooth as well as rough surface	Objective
+2.	Any specific design specification?	Appearance should be like a war Robot	objective
+3.	What safety measures do you want in your device?	The components should not get short circuited	Objective
+4.	Should the robot be portable or stationary?	It should be freely movable	Objective
+5.	What should be the functioning time?	It should work for at least 3 hour	Constraint
+6.	What should be the mass of the robot?	On an average the weight should be 3 kg	Constraint
+7.	What should be dimension of the robot?	The robot should be 1 feet×1 feet × 1 feet	Constraint
+8.	What should be the cost of the product?	It should be less than 5000 Rs	constraint
+9.	How should the robot interact?	Through hand gestures	Function
+10.	What are the functions the robot should perform?	It should attack and defense himself	Function
+11.	How age group can use the robot?	Its a toy for a children and also a prototype of a war robot	Function
+12.	Any Extra features Required?	Bluetooth connectivity	Function
+Obtain the information through basic survey and customer interaction and arrive at requirements
+S No.	Observation and from Lit-survey	Requirements
+1.	Based on the cost of the machines from the market	the cost of the machine should not exceed 5000 Rs
+2.	Based on the size of the available machines	the size should be 1 feet x 1 feet x 1 feet
+3.	Based on the standard weights available in the market	the weight should not exceed 3 kg
+4.	Based on the functioning time of machines available from market	it should work for about 3hours
+1.1 Identify the Clients Objectives
+Step 1: Prepare a list of design objectives
+
+Sl No.	Objectives
+1.	The Robot should be stable on the surface and should not topple
+2.	The Robot should be carried easily (Portable)
+3.	The robot should be quick to attack as well as defense himself
+4.	The robot should be affordable
+1.2 Prioritize the identified design objectives
+Priority among various objectives is set through a technique called pair-Wise comparison chart(PCC)
+
+Objectives	Portable	Stable	Quick	low cost	Score
+Portable	****	0	0	1	1
+Stable	1	****	1	1	3
+Quick	1	0	****	1	2
+low cost	0	0	0	****	0
+Rank the objectives in order of decreasing value of importance
+
+1.stable
+
+2.Quick
+
+3.Portable
+
+4.low cost
+
+Problem Definition version 1.1
+Design a Hand Gesture Controlled war robot .The robot should be stable on a surface & should not topple . It should be able to Quick in attacking and defensing action. The robot should be easy to carry.
+
+Identify the Constraints
+1.The robot should cost less than 5000 RS.
+
+2.The dimensions of the robot should be 1 feet x 1 feet x 1 feet
+
+3.The robot should be ready within 3 months.
+
+4.It should work at least for 3 hours
+
+Problem Definition version 1.2
+Design a Hand Gesture Controlled war robot.The robot should be stable on a surface & should not topple . It should be able to Quick in attacking and defensing action.The robot should be easy to carry and safe to use.The cost of building the robot should not exceed 5000 Rs.The dimensions of the robot should be 1 feet X 1 feet X 1 feet.The robot should be functioning for at least 3 hours. The robot should be ready in 3 months.
+
+Establish Functions
+1.The robot should be hand Gesture controlled.
+
+2.The robot should be able to attack.
+
+3.The robot should be able to defense itself.
+
+Problem Definition version 1.3
+Design a Gesture Controlled War robot.The robot should be stable on a surface & should not topple . It should be Quick in attacking and defensing actions. The robot should be easy to carry and safe to use.The cost of building the robot should not exceed 5000 Rs.The dimensions of the robot should be 1 feet X 1 feet X 1 feet.The robot should be functioning for at least 3 hours and should be ready in 3 months.The robot should be controlled through hand Gestures.
